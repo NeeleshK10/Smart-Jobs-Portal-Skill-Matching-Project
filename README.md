@@ -144,9 +144,7 @@ Stored securely in MongoDB for future analysis and job matching.
 
 
 
-## 👨‍💻 Author
 
-Neelesh Kannan (Neelesh K).
 
 
 
